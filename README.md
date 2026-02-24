@@ -1,11 +1,7 @@
-# Study Planner Project
+## Screenshots
 
-This project generates a study roadmap for multiple subjects based on duration.
+### Program Input
+![Input](screenshots/input.png)
 
-## Features
-- Multiple subjects support
-- Weekly roadmap generator
-- Beginner-friendly domain project
-
-## Tech
-Java
+### Program Output
+![Output](screenshots/output.png)
